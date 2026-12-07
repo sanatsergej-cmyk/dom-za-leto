@@ -1,0 +1,29 @@
+/* Stage 38: responsive reading order, touch targets, scroll hints */
+.ds-site main button[data-s33-query],.ds-site main .fq-filter,.ds-site main .s33-searchline button,.ds-site main .s33-related a{min-height:44px;display:inline-flex;align-items:center;justify-content:center;line-height:1.35}
+.s38-scroll-hint{display:none;font-size:13px;line-height:1.4;margin:8px 0;color:inherit}
+.s38-scroll-hint.is-overflow{display:block}.s38-scroll-region:focus-visible{outline:2px solid #a33c1c;outline-offset:3px}
+@media(max-width:760px){
+ .rv-home #home .v4-frame{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;padding-top:10px}
+ .rv-home #home .v4-headline,.rv-home #home .v4-gallery{display:contents}
+ .rv-home #home .v4-topline{grid-row:1;min-width:0}
+ .rv-home #home .v4-headline>div:first-child{grid-row:2;min-width:0}
+ .rv-home #home .v4-photo{grid-row:3;aspect-ratio:1.8;max-height:none;margin:0;min-width:0}
+ .rv-home #home .v4-photo img{object-fit:contain;object-position:center;background:#d4d7cc}
+ .rv-home #home .v4-intro{grid-row:4;margin:0;min-width:0}
+ .rv-home #home .rv-facts{grid-row:5;min-width:0}
+ .rv-home #home .hero23-note{font-size:12px!important;line-height:1.45!important}
+ .rv-home #home .hero23-grid span{font-size:12px}
+ .rv-home #home .hero23-top{flex-wrap:wrap}.rv-home #home .hero23-top select{max-width:100%}
+ .rv-home #home .hero23-grid strong{overflow-wrap:anywhere}
+ .rv-home #technology .s30-video .tv-film{display:grid;grid-template-columns:minmax(0,1fr);padding:16px;gap:14px}
+ .rv-home #technology .s30-video .tv-frame{grid-row:1;width:min(100%,240px);margin:0 auto}
+ .rv-home #technology .s30-video .tv-frame video{width:100%;height:auto;max-height:46svh;object-fit:contain}
+ .rv-home #technology .s30-video .tv-film>div{grid-row:2;min-width:0}
+ .rv-home #technology .s30-video .tv-film h3{font-size:clamp(26px,7vw,36px);margin:8px 0 12px}
+ .ds-site .mobilebar{padding-bottom:max(8px,env(safe-area-inset-bottom))}
+ .ds-site dialog input:not([type=checkbox]):not([type=radio]),.ds-site dialog select,.ds-site dialog textarea{font-size:16px;max-width:100%}
+ .ds-site dialog{max-width:calc(100vw - 20px);max-height:calc(100dvh - 24px);overflow-y:auto;overscroll-behavior:contain}
+ .ds-site .ds-mega{overscroll-behavior:contain}
+ .ds-site .s33-home-list summary{min-height:44px}
+}
+@media(max-width:360px){.rv-home #home .hero23-grid{gap:8px}.rv-home #home .v4-photo{aspect-ratio:1.75}.rv-home #home .hero23-grid strong{font-size:17px}}

@@ -1,0 +1,1 @@
+(()=>{const q=s=>document.querySelector(s),sync=()=>{const p=q('.house-pack[aria-pressed=true]');if(!p)return;q('#hr66-selected-package').textContent=p.dataset.title;q('.house-next button.primary').dataset.pack=p.dataset.pick};document.querySelectorAll('.house-pack').forEach(b=>b.addEventListener('click',sync));sync()})();
